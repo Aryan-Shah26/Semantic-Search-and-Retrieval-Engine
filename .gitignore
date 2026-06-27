@@ -1,0 +1,8 @@
+data/*.index
+data/*.json
+data/*.pkl
+__pycache__/
+*.pyc
+.env
+.venv/
+*.egg-info/
